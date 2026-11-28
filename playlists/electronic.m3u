@@ -69,12 +69,6 @@ http://cc6.beheerstream.com:8102/stream
 # Homepage: https://www.rinse.fm/channels/kool
 #EXTINF:-1,Kool FM
 https://admin.stream.rinse.fm/proxy/kool/stream
-# Homepage: https://ksol.live/valleys-of-kasol
-#EXTINF:-1,KSOL - From the Valleys of Kasol
-https://ksol.live/hls/from_the_valleys_of_kasol/aac_hifi.m3u8
-# Homepage: https://ksol.live/suno-toh-sahi
-#EXTINF:-1,KSOL - Suno Toh Sahi
-https://ksol.live/hls/suno_toh_sahi/aac_hifi.m3u8
 # Homepage: https://limbikfreq.com/public/limbik_frequencies
 #EXTINF:-1,Limbik Frequencies
 https://limbikfreq.com/listen/limbik_frequencies/320.mp3

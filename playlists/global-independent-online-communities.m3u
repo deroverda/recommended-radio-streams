@@ -3,6 +3,9 @@
 # Homepage: https://www.20ftradio.net/
 #EXTINF:-1,20ft Radio
 https://20ft-radio.radiocult.fm/stream
+# Homepage: https://www.313.fm/
+#EXTINF:-1,313.FM
+http://icecast.ofdoom.com:8000/burst.mp3
 # Homepage: https://8ballradio.nyc
 #EXTINF:-1,8 Ball Radio
 https://eightball.out.airtime.pro/eightball_a
@@ -239,7 +242,7 @@ https://radioraheem.out.airtime.pro/radioraheem_a
 https://streamer.radio.co/sd6131729c/listen
 # Homepage: https://radioreverb.com
 #EXTINF:-1,Radio Reverb 97.2
-http://edge-audio-03-gos2.sharp-stream.com/radioreverb.mp3
+https://listen-radioreverb.sharp-stream.com/radioreverb.mp3
 # Homepage: https://samsam.world/
 #EXTINF:-1,Radio Sam Sam
 https://listen.radioking.com/radio/742276/stream/808768
