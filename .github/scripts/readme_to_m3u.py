@@ -15,6 +15,7 @@ import sys
 from stream_parser import DOWN_RE, ENTRY_RE, extract_streams
 
 HEADER_RE = re.compile(r'^(#{2,4})\s+(.*)')
+ALL_STATIONS = "all-stations.m3u"
 
 def strip_md_links(text):
     text = re.sub(r'<a[^>]*>.*?</a>|<a[^>]*/?>', '', text)
@@ -127,12 +128,23 @@ def main():
         write_m3u(out_path, entries, title)
         print(f"{slug}.m3u: {len(entries)} stations ({title})")
 
+    # One combined playlist of every stream, in README order, each URL once.
+    seen = set()
+    all_entries = []
+    for _title, entries in sections:
+        for entry in entries:
+            if entry[1] not in seen:
+                seen.add(entry[1])
+                all_entries.append(entry)
+    write_m3u(os.path.join(out_dir, ALL_STATIONS), all_entries, "All stations")
+    print(f"{ALL_STATIONS}: {len(all_entries)} stations (all categories)")
+
     # Drop playlists for categories that no longer exist in README (renamed or
     # removed). Guard against a partial parser regression: a real rename or
     # removal touches one or two files, so if many playlists suddenly look
     # stale it is far more likely the parser broke - refuse to prune and make
     # it visible rather than delete legitimate playlists.
-    current = {f"{slug}.m3u" for slug in slug_map}
+    current = {f"{slug}.m3u" for slug in slug_map} | {ALL_STATIONS}
     stale = [f for f in sorted(os.listdir(out_dir))
              if f.endswith(".m3u") and f not in current]
     if len(stale) > 2:
