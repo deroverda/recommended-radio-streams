@@ -15,3 +15,6 @@ http://stream-relay-geo.ntslive.net/stream2	NTS	Global Independent & Online Comm
 http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8	BBC Radio 6 Music	Rock, Indie, Alternative, Country & Folk	0
 https://example.org/live	Down After Stream	Synthetic Cases	1
 https://example.org/backup	Down After Stream	Synthetic Cases	1
+https://example.org/live2	Source After Stream	Synthetic Cases	0
+https://example.org/main	Capital Down	Synthetic Cases	1
+https://example.org/backup2	Capital Down	Synthetic Cases	1

@@ -34,9 +34,15 @@ STREAM_RE = re.compile(r'\[(Stream|Channel\s*[12]|[12])\]\((?P<url>[^)]+)\)', re
 # description links (which sit before trailing text/punctuation). The
 # optional trailing group tolerates one "*(down ...)*" note so a down-tagged
 # multi-stream entry is still parsed.
+# The chain must start right after the end of the description (sentence
+# punctuation, a closing quote, or a "*(down)*" note), so a link that ends a
+# sentence ("Has [History](url)") or follows the stream link ("[Stream](url)
+# [Source](url)") isn't taken for a stream.
 STREAM_CHAIN_RE = re.compile(
+    r'(?<=[.!?*:"\'”’])\s*'
     r'(?:\[[^\]]+\]\([^)]+\)\s*/\s*)*\[[^\]]+\]\([^)]+\)\s*'
-    r'(?:\*\(\s*down\b[^)]*\)\*?\s*)?$'
+    r'(?:\*\(\s*down\b[^)]*\)\*?\s*)?$',
+    re.I
 )
 STREAM_LINK_RE = re.compile(r'\[(?P<label>[^\]]+)\]\((?P<url>[^)]+)\)')
 HEADING_RE = re.compile(r'^#{2,4}\s+(.*)')

@@ -27,3 +27,6 @@ Real README lines that stream_parser.py must keep parsing the same way, plus one
 ### Synthetic Cases
 
 - [Down After Stream](https://example.org/): Down note after the streams. [Stream](https://example.org/live) / [Backup](https://example.org/backup) *(down, since 2026)*
+- [Link Ends Sentence](https://example.org/): Has a [History](https://example.org/history)
+- [Source After Stream](https://example.org/): Text. [Stream](https://example.org/live2) [Source](https://example.org/about)
+- [Capital Down](https://example.org/): Text. [Main](https://example.org/main) / [Backup](https://example.org/backup2) *(Down, since 2026)*
