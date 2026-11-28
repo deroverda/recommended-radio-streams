@@ -355,8 +355,8 @@ Internet radio I actually listen to: underground electronic, freeform, jazz, amb
 - ⭐ [ISEKOI Radio - Main Channel](https://isekoi-radio.com/): Electronic music framed as transmissions from an exoplanet 63 light-years away, since 2023. [Stream](https://public.isekoi-radio.com/listen/isekoi/radio.mp3)
 - [Italoradio.fm](https://italoradio.fm/): Classic and new Italo-disco. [Stream](http://cc6.beheerstream.com:8102/stream)
 - [Kool FM](https://www.rinse.fm/channels/kool): Jungle and drum and bass pioneer from 1991, now broadcasting from Rinse FM's studio. [Stream](https://admin.stream.rinse.fm/proxy/kool/stream)
-- [KSOL - From the Valleys of Kasol](https://ksol.live/valleys-of-kasol): Psytrance and goa trance for following the bass into the forest. [Stream](https://ksol.live/hls/from_the_valleys_of_kasol/aac_hifi.m3u8)
-- [KSOL - Suno Toh Sahi](https://ksol.live/suno-toh-sahi): Desi electronica, funk, and disco house, where a grandmother's playlist meets a DJ set. [Stream](https://ksol.live/hls/suno_toh_sahi/aac_hifi.m3u8)
+- [KSOL - From the Valleys of Kasol](https://ksol.live/valleys-of-kasol): Psytrance and goa trance for following the bass into the forest. *(down)* [Stream](https://ksol.live/hls/from_the_valleys_of_kasol/aac_hifi.m3u8)
+- [KSOL - Suno Toh Sahi](https://ksol.live/suno-toh-sahi): Desi electronica, funk, and disco house, where a grandmother's playlist meets a DJ set. *(down)* [Stream](https://ksol.live/hls/suno_toh_sahi/aac_hifi.m3u8)
 - [Limbik Frequencies](https://limbikfreq.com/public/limbik_frequencies): A mix of ambient, downtempo, glitch, and electronica from Milwaukee, leaning late-90s IDM. [Stream](https://limbikfreq.com/listen/limbik_frequencies/320.mp3)
 - [Minimal Mix Radio](https://minimalmix.com/): Deep tech house and dub techno mixes from a Polish DJ trio. [Stream](http://orion.shoutca.st:8750/stream)
 - [Modular Station](https://modular-station.com/): Modular-synth and test-gear music, techno to musique concrète to noise, English-language, French-run, since 2014. [Stream](https://broadcast.modular-station.com/listen/modular_station/radio.aac)
@@ -528,7 +528,6 @@ Internet radio I actually listen to: underground electronic, freeform, jazz, amb
 ---
 
 ### Rock, Indie, Alternative, Country & Folk <a id="rock-indie-alternative-country-folk"></a>
-- [Ace Cafe Radio](https://acecafe.com/ace-cafe-radio/): Rock 'n' roll from London's Ace Cafe. [Stream](https://listen.radioking.com/radio/69079/stream/106852)
 - [BAGeL Radio](https://www.bagelradio.com/): Post-punk, psych rock, and indie from DJ Ted Leibowitz, live-hosted every Friday since 2003. [Stream](http://ais-sa3.cdnstream1.com/2606_128.aac)
 - [BBC Radio 6 Music](https://www.bbc.co.uk/sounds/play/live/bbc_6music): Alternative music, new releases, and deep cuts. [Stream](http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8) ([More BBC streams](https://gist.github.com/bpsib/67089b959e4fa898af69fea59ad74bc3))
 - [Birch Street Radio](https://birchstreetradio.com/): Non-commercial mix of new music, classic rock, and indie, 60s to today. [Stream](https://streaming.live365.com/a97155)
