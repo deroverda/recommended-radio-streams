@@ -219,25 +219,19 @@ jobs:
           PROBE_TIMEOUT: 30
           MAX_RETRIES: 2
           RETRY_BASE_DELAY: 2
-        run: |
-          rc=0
-          bash .github/scripts/probe-streams.sh || rc=$?
-          # Exit 3 = the README parser produced zero stream URLs (state left
-          # untouched, a short report was written). Surface that as a job
-          # failure. Any other non-zero is a partial probe failure and stays
-          # non-fatal, which is what the old "|| true" protected.
-          [ "$rc" -eq 3 ] && exit 1
-          exit 0
+        # Station failures only go in the report; the script exits non-zero
+        # only when the check itself broke (2 = missing tool or README,
+        # 3 = no stream URLs parsed, 4 = results missing for some streams),
+        # so any non-zero fails the job.
+        run: bash .github/scripts/probe-streams.sh
 
       - name: Commit updated probe state
         if: github.event_name == 'schedule'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          # The probe step above captures its exit code (rc=$?) rather than using a bare
-          # `|| true`, and only hard-fails on rc=3 (zero URLs parsed) - any other non-zero
-          # exit is non-fatal, which means the state file may not exist yet. Nothing to
-          # commit in that case.
+          # This step only runs when the probe step succeeded. The file check is a
+          # guard for the first run ever, before any state file exists.
           [ -f .github/probe-state.json ] || exit 0
           git add .github/probe-state.json
           git diff --cached --quiet && exit 0

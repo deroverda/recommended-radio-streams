@@ -247,12 +247,15 @@ probe_one_url() {
   # Initialised so the classify_error call below has defined values even if the
   # loop body never runs (MAX_RETRIES <= 0). Note: the loop treats MAX_RETRIES
   # as a total attempt count, not "retries on top of one try".
-  local err="" status=1
+  local err="" status=1 no_audio=0 decoded_us
+  local prog_file="$tmp_dir/progress.$BASHPID"
 
   RESULT_CLASS="UNKNOWN"
   RESULT_DETAIL=""
 
   while [ "$attempt" -le "$MAX_RETRIES" ]; do
+    no_audio=0
+    rm -f "$prog_file"
     # One ffmpeg connection is the whole health check: connect, decode
     # $DECODE_SECONDS of audio, check the exit status. An earlier version
     # made a second connection whose exit status was never checked, so a
@@ -270,6 +273,7 @@ probe_one_url() {
       -i "$url" \
       -map 0:a:0 -vn -sn -dn \
       -t "$DECODE_SECONDS" \
+      -progress "$prog_file" \
       -f null - \
       2>&1)
     status=$?
@@ -280,7 +284,14 @@ probe_one_url() {
     # column). Pointers are random per run (ASLR), never meaningful.
     err=$(printf '%s' "$err" | sed -E 's/@ 0x[0-9a-fA-F]+//g; s/([Ss]egment) [0-9]+/\1 #/g')
 
+    # ffmpeg also exits 0 when the server sends a valid header and then no
+    # audio at all, so require at least one second of decoded audio.
     if [ "$status" -eq 0 ]; then
+      decoded_us=$(grep -oE '^out_time_us=[0-9]+' "$prog_file" 2>/dev/null | tail -n 1 | cut -d= -f2)
+      [ "${decoded_us:-0}" -lt 1000000 ] && no_audio=1
+    fi
+
+    if [ "$status" -eq 0 ] && [ "$no_audio" -eq 0 ]; then
       if check_silence_confirmed "$url"; then
         RESULT_CLASS="SILENT"
         RESULT_DETAIL="decoded OK but silent for >=${SILENCE_MIN_RATIO} of a ${SILENCE_CONFIRM_SECONDS}s window"
@@ -298,6 +309,11 @@ probe_one_url() {
     fi
   done
 
+  if [ "$no_audio" -eq 1 ]; then
+    RESULT_CLASS="NO_AUDIO"
+    RESULT_DETAIL="connected, but decoded $(( ${decoded_us:-0} / 1000 )) ms of audio in ${DECODE_SECONDS}s"
+    return 1
+  fi
   RESULT_CLASS=$(classify_error "$err" "$status" "$url")
   RESULT_DETAIL=$(sanitize_text "$err")
   [ -z "$RESULT_DETAIL" ] && RESULT_DETAIL="exit $status"
@@ -481,6 +497,23 @@ wait
 tmp_results="$tmp_dir/all.tsv"
 cat "$tmp_dir"/[0-9]*.tsv > "$tmp_results" 2>/dev/null || true
 
+# A probe subshell that died without writing its line would otherwise drop
+# that stream's failure streak from the state file. Keep the old state.
+got=$(cut -f2 "$tmp_results" | sort -u | wc -l)
+if [ "$got" -ne "$checked" ]; then
+  echo "Error: got results for $got of $checked streams - leaving $STATE_FILE untouched." >&2
+  {
+    echo "# Stream Probe Report - $(date -u '+%F %H:%M UTC')"
+    echo ""
+    echo "**Incomplete run: results for $got of $checked streams.** \`$STATE_FILE\` was left untouched. Streams with no result:"
+    echo ""
+    printf '%s\n' "${urls[@]}" | sort > "$tmp_dir/planned.txt"
+    cut -f2 "$tmp_results" | sort -u | comm -23 "$tmp_dir/planned.txt" - | sed 's/^/- </; s/$/>/'
+  } > "$REPORT"
+  [ -n "${GITHUB_STEP_SUMMARY:-}" ] && cat "$REPORT" >> "$GITHUB_STEP_SUMMARY"
+  exit 4
+fi
+
 # ----------------------------------------------------------------------------
 # Aggregate results
 # ----------------------------------------------------------------------------
@@ -528,7 +561,8 @@ while IFS=$'\t' read -r result url detail name section down; do
   fi
   # Entry is tagged "*(down)*" in README and still failing. Split by whether
   # CI can actually tell it's dead. NOT_FOUND / DNS_FAILURE / SERVER_ERROR
-  # look the same from any IP, so "still down" is trustworthy. SILENT is
+  # look the same from any IP, so "still down" is strong evidence; the other
+  # errors that land in this group are weaker. SILENT is
   # grouped here too, but a live-only station is silent whenever it is off
   # air, so it can be SILENT without being dead. AUTH_REQUIRED / TIMEOUT / CONNECTION_RESET / RATE_LIMITED are
   # exactly what a datacenter-IP block produces, so CI can't say whether the
@@ -573,7 +607,7 @@ done < "$tmp_results"
 {
   echo "# Stream Probe Report - $(date -u '+%F %H:%M UTC')"
   echo ""
-  echo "Checked **$checked** streams: **$total_ok** OK (**$recovered** of them recovered), **$manual** unexpected failures, **$silent** silent, **$known_down_recheck** tagged-down needing recheck, **$ci_blocked** CI-blocked, **$known_down** confirmed still-down."
+  echo "Checked **$checked** streams: **$total_ok** OK (**$recovered** of them recovered), **$manual** unexpected failures, **$silent** silent, **$known_down_recheck** tagged-down needing recheck, **$ci_blocked** CI-blocked, **$known_down** tagged-down still failing."
   echo ""
   echo "Sections are ordered most-actionable first. Failure tables sort by consecutive-run count, so a **Runs** of 1 is new this run; stop reading once you hit a section with nothing to act on. A \`SILENT\` result means the stream connected and decoded without error but produced no audible signal. Scheduled stations are silent when off air, so SILENT streams get their own section and are not counted as failures."
   echo ""
@@ -616,8 +650,8 @@ done < "$tmp_results"
   echo ""
   emit_failure_table "$(printf '%s' "$ci_blocked_rows" | awk -F'\t' 'NF && $1+0 >= 3')"
   echo ""
-  echo "## Known-Down - confirmed"
-  echo "_Tagged \`*(down)*\` and failing with an error CI can trust from any IP (404, DNS, server error). Genuinely down. A SILENT row here is the exception: a live-only station is silent whenever it is off air, so check it at its broadcast time. Nothing to do week to week - but a high Runs count is the cue to stop keeping the entry and cut it._"
+  echo "## Known-Down - still failing"
+  echo "_Tagged \`*(down)*\` and still failing from CI, with an error that is not a typical datacenter-IP block. 404 and DNS failures look the same from any IP and are strong evidence. Server, SSL, playlist, NO_AUDIO and UNKNOWN errors can be temporary, and a SILENT row is often a live-only station that is off air. Before cutting an entry, check the station's own site and, for anything but 404 or DNS, play it from home._"
   echo ""
   emit_failure_table "$known_down_rows"
   echo ""
