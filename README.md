@@ -104,7 +104,7 @@ Internet radio I actually listen to: underground electronic, freeform, jazz, amb
 - [Moon Phase Radio - Ambient](https://www.moonphaseradio.com/): Ambient, broadcasting since 2010, themed around the stillness of the moon. [Stream](https://cp12.serverse.com/proxy/moonphase/stream)
 - [Moss Garden](https://moss.garden): Ambient stream layered with listener-submitted field recordings from around the world. [Stream](https://radio.moss.garden/listen/moss_garden/radio.mp3)
 - [Mountain Chill](https://mountainchill.com): Only full-time chillout FM station in the US, run by two brothers from Telluride since 2011. [Stream](https://mountain-chill.radiocult.fm/stream)
-- [Nordic Lodge](https://www.nordiclodgeradio.com/): Copenhagen-based downtempo and lounge. [Stream](http://radio.streemlion.com:1160/stream)
+- [Nordic Lodge](https://www.nordiclodgeradio.com/): Copenhagen-based downtempo and lounge. *(down)* [Stream](http://radio.streemlion.com:1160/stream)
 - [NTS - Field Recordings](https://www.nts.live/infinite-mixtapes/field-recordings): Listener-submitted field recordings of homes, cities, and gardens worldwide. [Stream](https://stream-mixtape-geo.ntslive.net/mixtape23)
 - [NTS - Slow Focus](https://www.nts.live/infinite-mixtapes/slow-focus): Drone, ambient, and ragas. [Stream](https://stream-mixtape-geo.ntslive.net/mixtape)
 - [Psyndora - Chillout](https://www.psyndora.com/chill.html): Ambient and psybient channel from a Patras, Greece psytrance station. [Stream](https://cast.magicstreams.gr:9125/;)
