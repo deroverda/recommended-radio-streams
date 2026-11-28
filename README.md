@@ -186,7 +186,7 @@ Internet radio I actually listen to: underground electronic, freeform, jazz, amb
 ### Global Independent & Online Communities <a id="global-indie-radio"></a>
 *Independent web broadcasters with a strong physical or human identity: collectives, artist-run studios, and community projects, not defined by any single genre.*
 - [20ft Radio](https://www.20ftradio.net/): Music from a former factory in Kyiv. [Stream](https://20ft-radio.radiocult.fm/stream)
-- [313.FM](https://www.313.fm/): Electronic music born in the depths of a Detroit warehouse. *(down)* [Stream](http://icecast.ofdoom.com:8000/burst.mp3)
+- [313.FM](https://www.313.fm/): Electronic music born in the depths of a Detroit warehouse. [Stream](http://icecast.ofdoom.com:8000/burst.mp3)
 - [8 Ball Radio](https://8ballradio.nyc): NYC artist collective running radio, zines, and public-access TV from Chinatown since 2014. [Stream](https://eightball.out.airtime.pro/eightball_a)
 - [8Radio.com](https://8radio.com/): Independent alternative from Dublin, founded in 2013 by ex-Phantom FM's Simon Maher. [Stream](https://edge4.audioxi.com/8RADIO)
 - [Aaja Music](https://aajamusic.com/): Electronic and DJ sets from a bar in a Deptford railway arch, London. [Channel 1](https://aaja.radiocult.fm/stream) / [Channel 2](https://aaja-2.radiocult.fm/stream)
@@ -263,7 +263,7 @@ Internet radio I actually listen to: underground electronic, freeform, jazz, amb
 - [Radio Quantica](https://www.radioquantica.com/): Underground shows from a Lisbon community collective, since 2015. [Stream](https://libretime.radioquantica.com/main.mp3)
 - [Radio Raheem](https://radioraheem.it/): Independent, music-focused Milan station based at the Triennale since 2017. [Stream](https://radioraheem.out.airtime.pro/radioraheem_a)
 - [Radio Relativa](https://radiorelativa.eu/): Experimental sounds and young artists from a Madrid community collective. [Stream](https://streamer.radio.co/sd6131729c/listen)
-- [Radio Reverb 97.2](https://radioreverb.com): Brighton's licensed community station, started during the 2004 Brighton Festival. [Stream](http://edge-audio-03-gos2.sharp-stream.com/radioreverb.mp3)
+- [Radio Reverb 97.2](https://radioreverb.com): Brighton's licensed community station, started during the 2004 Brighton Festival. [Stream](https://listen-radioreverb.sharp-stream.com/radioreverb.mp3)
 - [Radio Sam Sam](https://samsam.world/): World grooves, jazz beats, and psych-folk from the SAM SAM Festival in the Fontainebleau Forest. [Stream](https://listen.radioking.com/radio/742276/stream/808768)
 - [Radio Santana Breda](https://radiosantana.blogspot.com/?m=0): From a 1980s FM DX hobbyist, now playing Philadelphia soul, Motown, and synth-pop. [Stream](https://server7.radio-streams.net/proxy/santana/stream)
 - [Radio Sofa](https://www.radio-sofa.com/): Electronic music collective, founded in April 2020 to keep Paris venues alive during COVID closures. [Stream](https://radio.radio-sofa.com/listen/radio_sofa/radio.mp3)
@@ -306,7 +306,7 @@ Internet radio I actually listen to: underground electronic, freeform, jazz, amb
 - [Arctic Outpost Radio](https://www.aor.am/): Shellac 78s from 1902-1958, big band, jazz, swing, vintage country and blues. [Stream](https://radio.streemlion.com:3475/stream)
 - [Beatles Radio](https://you.radio/station/exclusiveradio-beatles): Nothing but the Beatles and solo projects. [Stream](http://stream.zeno.fm/e4auhdgm6cquv)
 - [Flower Power Radio](https://www.flowerpowerradio.com/): Hits from the 1950s, 60s and 70s, rock, pop, soul, Motown and disco. [Stream](http://uk1.streamingpulse.com:7000/,)
-- [Great Big Radio](https://www.greatbigradio.com/): Power pop of the 60s-80s from New York, forgotten songs next to the hits. [Stream](https://pstnet8.shoutcastnet.com:10064/stream)
+- [Great Big Radio](https://www.greatbigradio.com/): Power pop of the 60s-80s from New York, forgotten songs next to the hits. [Stream](https://pstnet5.shoutcastnet.com:10064/stream)
 - [J-Club Bandstand](https://jclubbandstand.torontocast.stream/stations/index.html): Jazz music from the 1930s and 1940s. [Stream](https://cast1.torontocast.com:2060/stream)
 - ⭐ [LuxuriaMusic](https://luxuriamusic.com): Surf, bossa nova, exotica, and space-age lounge. [Stream](http://ice10.securenetsystems.net/LUXOMP3)
 - [Mad Music Radio - Oldies Radio](https://wgdr.rocks/): Oldies and soft rock hits through the 70s. [Stream](http://janus.shoutca.st:8259/,)
