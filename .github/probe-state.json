@@ -1,67 +1,94 @@
 {
   "_category_totals": {
     "AUTH_REQUIRED": 2,
-    "NOT_FOUND": 3,
-    "OK": 451,
-    "SERVER_ERROR": 2,
-    "SILENT": 8,
-    "TIMEOUT": 4
+    "NOT_FOUND": 4,
+    "OK": 442,
+    "SERVER_ERROR": 3,
+    "SILENT": 6,
+    "TIMEOUT": 13
   },
   "http://83.240.65.106:8000/doom": {
-    "consecutive_failures": 47
+    "consecutive_failures": 48
+  },
+  "http://ice10.securenetsystems.net/LUXOMP3": {
+    "consecutive_failures": 1
+  },
+  "http://ice64.securenetsystems.net/KBON": {
+    "consecutive_failures": 1
+  },
+  "http://ice7.securenetsystems.net/KCSM2": {
+    "consecutive_failures": 1
+  },
+  "http://ice9.securenetsystems.net/DSR": {
+    "consecutive_failures": 1
   },
   "http://radio.streemlion.com:1160/stream": {
-    "consecutive_failures": 3
-  },
-  "https://aaja.radiocult.fm/stream": {
-    "consecutive_failures": 1
+    "consecutive_failures": 4
   },
   "https://azuracast.wearevarious.com/listen/we_are_various/live.mp3": {
-    "consecutive_failures": 21
+    "consecutive_failures": 22
   },
-  "https://clydebuiltradio.out.airtime.pro/clydebuiltradio_a": {
-    "consecutive_failures": 12
-  },
-  "https://edge.mixlr.com/channel/vgmet": {
-    "consecutive_failures": 21
-  },
-  "https://eightball.out.airtime.pro/eightball_a": {
+  "https://broadcast.idaidaida.net:8000/stream": {
     "consecutive_failures": 1
   },
+  "https://clydebuiltradio.out.airtime.pro/clydebuiltradio_a": {
+    "consecutive_failures": 13
+  },
+  "https://edge.mixlr.com/channel/vgmet": {
+    "consecutive_failures": 22
+  },
   "https://frittofm2020.out.airtime.pro/frittofm2020_a": {
+    "consecutive_failures": 2
+  },
+  "https://ice23.securenetsystems.net/CIUT": {
+    "consecutive_failures": 1
+  },
+  "https://ice23.securenetsystems.net/WSUMFM": {
+    "consecutive_failures": 1
+  },
+  "https://ice64.securenetsystems.net/WBJC": {
+    "consecutive_failures": 1
+  },
+  "https://icecast.lyl.live/live": {
     "consecutive_failures": 1
   },
   "https://ksol.live/hls/from_the_valleys_of_kasol/aac_hifi.m3u8": {
-    "consecutive_failures": 5
+    "consecutive_failures": 6
   },
   "https://ksol.live/hls/suno_toh_sahi/aac_hifi.m3u8": {
-    "consecutive_failures": 5
+    "consecutive_failures": 6
+  },
+  "https://listen-radioreverb.sharp-stream.com/radioreverb.mp3": {
+    "consecutive_failures": 1
   },
   "https://livepeercdn.studio/hls/85c28sa2o8wppm58/index.m3u8": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
-  "https://radio.mensajito.mx/nopalA": {
+  "https://nature-rex.radioca.st/stream": {
+    "consecutive_failures": 1
+  },
+  "https://pantano.ovh:8444/pantano": {
     "consecutive_failures": 1
   },
   "https://radio.streemlion.com:3475/stream": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
-  "https://radio.veneno.live/stream/main": {
+  "https://radio80k.out.airtime.pro/radio80k_a": {
     "consecutive_failures": 1
   },
   "https://screamcheese.radioca.st/stream": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "https://stayfm.com:8443/archive": {
-    "consecutive_failures": 1
-  },
-  "https://stream.skylab-radio.com/live": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "https://studioneau.out.airtime.pro/studioneau_a": {
-    "consecutive_failures": 8
+    "consecutive_failures": 9
   },
   "https://totallywired.out.airtime.pro/totallywired_a": {
-    "consecutive_failures": 4
+    "consecutive_failures": 5
+  },
+  "https://transliacija.audiomastering.lt/radiovilnius-mp3": {
+    "consecutive_failures": 1
   }
 }
