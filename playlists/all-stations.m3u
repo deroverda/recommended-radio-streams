@@ -60,6 +60,9 @@ https://radio.moss.garden/listen/moss_garden/radio.mp3
 # Homepage: https://mountainchill.com
 #EXTINF:-1,Mountain Chill
 https://mountain-chill.radiocult.fm/stream
+# Homepage: https://www.nordiclodgeradio.com/
+#EXTINF:-1,Nordic Lodge
+http://radio.streemlion.com:1160/stream
 # Homepage: https://www.nts.live/infinite-mixtapes/field-recordings
 #EXTINF:-1,NTS - Field Recordings
 https://stream-mixtape-geo.ntslive.net/mixtape23
@@ -72,6 +75,9 @@ https://cast.magicstreams.gr:9125/;
 # Homepage: https://www.radioislanegra.com/
 #EXTINF:-1,Radio Isla Negra - Slowbeat
 https://radioislanegra.org/radio/8000/basic.aac
+# Homepage: https://www.radio-of-magic.com/en/
+#EXTINF:-1,Radio of Magic
+https://play.radioking.io/radio-of-magic-stream
 # Homepage: https://boxradio.net/en/radio/rain-thunderstorms-sounds
 #EXTINF:-1,Rain & Thunderstorms Sounds
 https://boxradio-edge-01.streamafrica.net/rain
@@ -377,7 +383,7 @@ https://stream.looseantenna.fm/radio/8000/default.mp3
 https://loosefm.radiocult.fm/stream
 # Homepage: https://www.thelotradio.com
 #EXTINF:-1,The Lot Radio
-https://livepeercdn.studio/hls/85c28sa2o8wppm58/index.m3u8
+https://live-test.thelotradio.com/live/vaudio/index.m3u8
 # Homepage: https://lyl.live/
 #EXTINF:-1,LYL Radio
 https://icecast.lyl.live/live
@@ -537,6 +543,9 @@ https://slackradiolive.com/listen/slack_radio/radio.mp3
 # Homepage: https://sohoradio.com/
 #EXTINF:-1,Soho Radio
 https://sohoradiomusic.doughunt.co.uk:8010/320mp3
+# Homepage: https://www.spaz.org/radio/
+#EXTINF:-1,SPAZ Radio
+http://radio.spaz.org:8050/radio
 # Homepage: https://stationstation.fr/
 #EXTINF:-1,Station Station
 https://libretime.stationstation.fr/main
@@ -804,6 +813,9 @@ https://listen.teknivalradio.com/listen/teknivalradio/radio.mp3
 # Homepage: https://tm-radio.com/
 #EXTINF:-1,TM Radio
 https://stream.tm-radio.com/tribalmixes
+# Homepage: https://trax-radio-uk.com/
+#EXTINF:-1,Trax Radio UK
+https://stream.trax-radio-uk.com/listen/trax/radio.aac
 # Homepage: https://www.90s90s.de/radios
 #EXTINF:-1,90s90s - HipHop & Rap
 https://streams.90s90s.de/hiphop/mp3-192
@@ -1113,6 +1125,9 @@ https://usa19.fastcast4u.com:7430/,
 # Homepage: http://www.kingdubfamily.com/
 #EXTINF:-1,King Dub Radio
 http://london-dedicated.myautodj.com:8862/stream
+# Homepage: https://www.lagrosseradio.com/radio-reggae/ecouter-radio-reggae/
+#EXTINF:-1,La Grosse Radio - Reggae
+http://hd.lagrosseradio.info/lagrosseradio-reggae-192.mp3
 # Homepage: https://www.nts.live/infinite-mixtapes/island-time
 #EXTINF:-1,NTS - Island Time
 https://stream-mixtape-geo.ntslive.net/mixtape21
@@ -1344,9 +1359,6 @@ https://christmasfm.cdnstream1.com/2547_128.mp3
 # Homepage: https://thechristmasstation.org/
 #EXTINF:-1,The Christmas Station
 http://stream.radio.co/s63541ce9b/listen
-# Homepage: https://deadair.co/
-#EXTINF:-1,Dead Air
-https://screamcheese.radioca.st/stream
 # Homepage: https://holidazehalloweenradio.com/
 #EXTINF:-1,Holidaze Halloween Radio
 https://ec3.yesstreaming.net:4355/stream

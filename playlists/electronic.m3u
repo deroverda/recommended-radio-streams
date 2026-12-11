@@ -153,3 +153,6 @@ https://listen.teknivalradio.com/listen/teknivalradio/radio.mp3
 # Homepage: https://tm-radio.com/
 #EXTINF:-1,TM Radio
 https://stream.tm-radio.com/tribalmixes
+# Homepage: https://trax-radio-uk.com/
+#EXTINF:-1,Trax Radio UK
+https://stream.trax-radio-uk.com/listen/trax/radio.aac

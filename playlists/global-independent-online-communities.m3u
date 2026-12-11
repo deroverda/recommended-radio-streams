@@ -134,7 +134,7 @@ https://stream.looseantenna.fm/radio/8000/default.mp3
 https://loosefm.radiocult.fm/stream
 # Homepage: https://www.thelotradio.com
 #EXTINF:-1,The Lot Radio
-https://livepeercdn.studio/hls/85c28sa2o8wppm58/index.m3u8
+https://live-test.thelotradio.com/live/vaudio/index.m3u8
 # Homepage: https://lyl.live/
 #EXTINF:-1,LYL Radio
 https://icecast.lyl.live/live
@@ -294,6 +294,9 @@ https://slackradiolive.com/listen/slack_radio/radio.mp3
 # Homepage: https://sohoradio.com/
 #EXTINF:-1,Soho Radio
 https://sohoradiomusic.doughunt.co.uk:8010/320mp3
+# Homepage: https://www.spaz.org/radio/
+#EXTINF:-1,SPAZ Radio
+http://radio.spaz.org:8050/radio
 # Homepage: https://stationstation.fr/
 #EXTINF:-1,Station Station
 https://libretime.stationstation.fr/main
