@@ -1,32 +1,26 @@
 {
   "http://www.giantsofjazzradio.co.uk/": {
-    "consecutive_failures": 5
+    "consecutive_failures": 6
   },
   "https://compound-eye.org/": {
-    "consecutive_failures": 50
+    "consecutive_failures": 51
   },
   "https://ksol.live/": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "https://ksol.live/suno-toh-sahi": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "https://ksol.live/valleys-of-kasol": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "https://liquiddoom.net/": {
-    "consecutive_failures": 50
+    "consecutive_failures": 51
   },
   "https://mountainchill.com/": {
-    "consecutive_failures": 30
+    "consecutive_failures": 31
   },
   "https://oroko.live/": {
-    "consecutive_failures": 4
-  },
-  "https://www.payphone-project.com/payphone-radio-network": {
-    "consecutive_failures": 1
-  },
-  "https://www.scenestream.net/": {
-    "consecutive_failures": 1
+    "consecutive_failures": 5
   }
 }
