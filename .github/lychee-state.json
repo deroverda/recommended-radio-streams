@@ -1,26 +1,35 @@
 {
   "http://www.giantsofjazzradio.co.uk/": {
-    "consecutive_failures": 6
+    "consecutive_failures": 7
   },
   "https://compound-eye.org/": {
-    "consecutive_failures": 51
+    "consecutive_failures": 52
   },
   "https://ksol.live/": {
-    "consecutive_failures": 3
+    "consecutive_failures": 4
   },
   "https://ksol.live/suno-toh-sahi": {
-    "consecutive_failures": 3
+    "consecutive_failures": 4
   },
   "https://ksol.live/valleys-of-kasol": {
-    "consecutive_failures": 3
+    "consecutive_failures": 4
   },
   "https://liquiddoom.net/": {
-    "consecutive_failures": 51
+    "consecutive_failures": 52
   },
   "https://mountainchill.com/": {
-    "consecutive_failures": 31
+    "consecutive_failures": 32
   },
   "https://oroko.live/": {
-    "consecutive_failures": 5
+    "consecutive_failures": 6
+  },
+  "https://radiovilnius.live/": {
+    "consecutive_failures": 1
+  },
+  "https://www.54house.fm/": {
+    "consecutive_failures": 1
+  },
+  "https://www.svenskfolkmusik.nu/": {
+    "consecutive_failures": 1
   }
 }
