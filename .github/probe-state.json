@@ -1,92 +1,54 @@
 {
   "_category_totals": {
     "AUTH_REQUIRED": 2,
-    "CONNECTION_RESET": 1,
+    "CONNECTION_RESET": 2,
     "NOT_FOUND": 1,
-    "OK": 447,
-    "SERVER_ERROR": 2,
-    "SILENT": 5,
-    "TIMEOUT": 16
+    "OK": 460,
+    "PLAYLIST_PARSE_ERROR": 1,
+    "SERVER_ERROR": 1,
+    "SILENT": 4,
+    "TIMEOUT": 3
   },
   "http://83.240.65.106:8000/doom": {
-    "consecutive_failures": 52
+    "consecutive_failures": 53
   },
-  "http://ice10.securenetsystems.net/LUXOMP3": {
-    "consecutive_failures": 1
-  },
-  "http://ice64.securenetsystems.net/KBON": {
-    "consecutive_failures": 1
-  },
-  "http://ice7.securenetsystems.net/KCSM2": {
-    "consecutive_failures": 1
-  },
-  "http://ice9.securenetsystems.net/DSR": {
-    "consecutive_failures": 1
-  },
-  "http://stream.willstare.com:8450/,": {
+  "http://uk4-vn.webcast-server.net:9270/,": {
     "consecutive_failures": 1
   },
   "https://54house.fm:9013/stream": {
-    "consecutive_failures": 1
-  },
-  "https://azuracast.wearevarious.com/listen/we_are_various/live.mp3": {
-    "consecutive_failures": 26
-  },
-  "https://boxradio-edge-01.streamafrica.net/rain": {
-    "consecutive_failures": 1
-  },
-  "https://clydebuiltradio.out.airtime.pro/clydebuiltradio_a": {
-    "consecutive_failures": 17
-  },
-  "https://edge.iono.fm/xice/uctradio_live_high.aac": {
-    "consecutive_failures": 1
-  },
-  "https://edge.mixlr.com/channel/vgmet": {
-    "consecutive_failures": 26
-  },
-  "https://headwaxradio.radioca.st/stream": {
-    "consecutive_failures": 3
-  },
-  "https://ice23.securenetsystems.net/CIUT": {
-    "consecutive_failures": 1
-  },
-  "https://ice23.securenetsystems.net/WSUMFM": {
-    "consecutive_failures": 1
-  },
-  "https://ice64.securenetsystems.net/WBJC": {
-    "consecutive_failures": 1
-  },
-  "https://icecast.lyl.live/live": {
-    "consecutive_failures": 1
-  },
-  "https://ksol.live/hls/from_the_valleys_of_kasol/aac_hifi.m3u8": {
-    "consecutive_failures": 10
-  },
-  "https://ksol.live/hls/suno_toh_sahi/aac_hifi.m3u8": {
-    "consecutive_failures": 10
-  },
-  "https://listen.radioking.com/radio/314507/stream/361754": {
     "consecutive_failures": 2
   },
-  "https://pstnet5.shoutcastnet.com:10064/stream": {
+  "https://azuracast.wearevarious.com/listen/we_are_various/live.mp3": {
+    "consecutive_failures": 27
+  },
+  "https://clydebuiltradio.out.airtime.pro/clydebuiltradio_a": {
+    "consecutive_failures": 18
+  },
+  "https://edge.mixlr.com/channel/vgmet": {
+    "consecutive_failures": 27
+  },
+  "https://headwaxradio.radioca.st/stream": {
+    "consecutive_failures": 4
+  },
+  "https://hls-prod.rovr.live/prod/stream_plus02/llhls.m3u8": {
+    "consecutive_failures": 1
+  },
+  "https://muitoradio.out.airtime.pro/muitoradio_a": {
+    "consecutive_failures": 1
+  },
+  "https://partneraudio.wavefarm.org/radius.mp3": {
+    "consecutive_failures": 1
+  },
+  "https://radio.veneno.live/stream/main": {
     "consecutive_failures": 1
   },
   "https://screamcheese.radioca.st/stream": {
-    "consecutive_failures": 6
-  },
-  "https://stream.willstare.com:8850/,": {
-    "consecutive_failures": 1
-  },
-  "https://stream.willstare.com:8860/,": {
-    "consecutive_failures": 1
-  },
-  "https://stream.zeno.fm/nftv61u086etv": {
-    "consecutive_failures": 1
+    "consecutive_failures": 7
   },
   "https://totallywired.out.airtime.pro/totallywired_a": {
-    "consecutive_failures": 9
+    "consecutive_failures": 10
   },
   "https://transliacija.audiomastering.lt/radiovilnius-mp3": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   }
 }
