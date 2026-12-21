@@ -1,54 +1,53 @@
 {
   "_category_totals": {
     "AUTH_REQUIRED": 2,
-    "CONNECTION_RESET": 2,
+    "CONNECTION_RESET": 1,
     "NOT_FOUND": 1,
     "OK": 460,
-    "PLAYLIST_PARSE_ERROR": 1,
     "SERVER_ERROR": 1,
-    "SILENT": 4,
+    "SILENT": 6,
     "TIMEOUT": 3
   },
   "http://83.240.65.106:8000/doom": {
-    "consecutive_failures": 53
+    "consecutive_failures": 54
   },
   "http://uk4-vn.webcast-server.net:9270/,": {
-    "consecutive_failures": 1
-  },
-  "https://54house.fm:9013/stream": {
     "consecutive_failures": 2
   },
+  "https://54house.fm:9013/stream": {
+    "consecutive_failures": 3
+  },
   "https://azuracast.wearevarious.com/listen/we_are_various/live.mp3": {
-    "consecutive_failures": 27
+    "consecutive_failures": 28
   },
   "https://clydebuiltradio.out.airtime.pro/clydebuiltradio_a": {
-    "consecutive_failures": 18
+    "consecutive_failures": 19
   },
   "https://edge.mixlr.com/channel/vgmet": {
-    "consecutive_failures": 27
+    "consecutive_failures": 28
   },
   "https://headwaxradio.radioca.st/stream": {
-    "consecutive_failures": 4
+    "consecutive_failures": 5
   },
-  "https://hls-prod.rovr.live/prod/stream_plus02/llhls.m3u8": {
+  "https://icecast.lyl.live/live": {
     "consecutive_failures": 1
   },
   "https://muitoradio.out.airtime.pro/muitoradio_a": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "https://partneraudio.wavefarm.org/radius.mp3": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
-  "https://radio.veneno.live/stream/main": {
+  "https://radio80k.out.airtime.pro/radio80k_a": {
     "consecutive_failures": 1
   },
   "https://screamcheese.radioca.st/stream": {
-    "consecutive_failures": 7
+    "consecutive_failures": 8
+  },
+  "https://studioneau.out.airtime.pro/studioneau_a": {
+    "consecutive_failures": 1
   },
   "https://totallywired.out.airtime.pro/totallywired_a": {
-    "consecutive_failures": 10
-  },
-  "https://transliacija.audiomastering.lt/radiovilnius-mp3": {
-    "consecutive_failures": 2
+    "consecutive_failures": 11
   }
 }
