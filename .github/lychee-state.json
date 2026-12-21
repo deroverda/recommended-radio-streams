@@ -1,29 +1,44 @@
 {
   "http://www.giantsofjazzradio.co.uk/": {
-    "consecutive_failures": 8
+    "consecutive_failures": 9
+  },
+  "https://3jradio.com/": {
+    "consecutive_failures": 1
+  },
+  "https://arcaderadio.com/index.html": {
+    "consecutive_failures": 1
   },
   "https://compound-eye.org/": {
-    "consecutive_failures": 53
+    "consecutive_failures": 54
+  },
+  "https://darkentertainments.com/": {
+    "consecutive_failures": 1
   },
   "https://liquiddoom.net/": {
-    "consecutive_failures": 53
+    "consecutive_failures": 54
   },
   "https://mountainchill.com/": {
-    "consecutive_failures": 33
+    "consecutive_failures": 34
+  },
+  "https://mouthfull.live/": {
+    "consecutive_failures": 1
   },
   "https://oroko.live/": {
-    "consecutive_failures": 7
+    "consecutive_failures": 8
   },
-  "https://radiovilnius.live/": {
-    "consecutive_failures": 2
+  "https://radio-locator.com/": {
+    "consecutive_failures": 1
   },
   "https://www.54house.fm/": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
-  "https://www.bobskaradio.com/": {
+  "https://www.neuradio.it/": {
+    "consecutive_failures": 1
+  },
+  "https://www.poolfm.com.br/": {
     "consecutive_failures": 1
   },
   "https://www.svenskfolkmusik.nu/": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   }
 }
