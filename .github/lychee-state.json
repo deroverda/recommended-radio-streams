@@ -1,44 +1,56 @@
 {
-  "http://www.giantsofjazzradio.co.uk/": {
-    "consecutive_failures": 9
-  },
   "https://3jradio.com/": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "https://arcaderadio.com/index.html": {
+    "consecutive_failures": 2
+  },
+  "https://bru-zane.com/classical-radio/": {
+    "consecutive_failures": 1
+  },
+  "https://commodexplorer.c-prod.net/": {
     "consecutive_failures": 1
   },
   "https://compound-eye.org/": {
-    "consecutive_failures": 54
+    "consecutive_failures": 55
   },
   "https://darkentertainments.com/": {
+    "consecutive_failures": 2
+  },
+  "https://ignoreradio.com/": {
+    "consecutive_failures": 1
+  },
+  "https://intergalactic.fm/": {
+    "consecutive_failures": 1
+  },
+  "https://kzsu.stanford.edu/": {
     "consecutive_failures": 1
   },
   "https://liquiddoom.net/": {
-    "consecutive_failures": 54
+    "consecutive_failures": 55
+  },
+  "https://minimalmix.com/": {
+    "consecutive_failures": 1
   },
   "https://mountainchill.com/": {
-    "consecutive_failures": 34
+    "consecutive_failures": 35
   },
   "https://mouthfull.live/": {
+    "consecutive_failures": 2
+  },
+  "https://www.lagrosseradio.com/radio-reggae/ecouter-radio-reggae/": {
     "consecutive_failures": 1
-  },
-  "https://oroko.live/": {
-    "consecutive_failures": 8
-  },
-  "https://radio-locator.com/": {
-    "consecutive_failures": 1
-  },
-  "https://www.54house.fm/": {
-    "consecutive_failures": 3
   },
   "https://www.neuradio.it/": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "https://www.poolfm.com.br/": {
+    "consecutive_failures": 2
+  },
+  "https://www.radiocentraal.be/": {
     "consecutive_failures": 1
   },
-  "https://www.svenskfolkmusik.nu/": {
-    "consecutive_failures": 3
+  "https://www.wearevarious.com/": {
+    "consecutive_failures": 1
   }
 }
