@@ -3,50 +3,57 @@
     "AUTH_REQUIRED": 3,
     "CONNECTION_RESET": 1,
     "NOT_FOUND": 1,
-    "OK": 460,
-    "SILENT": 6,
+    "OK": 458,
+    "PLAYLIST_PARSE_ERROR": 1,
+    "SILENT": 7,
     "TIMEOUT": 3
   },
   "http://83.240.65.106:8000/doom": {
-    "consecutive_failures": 55
+    "consecutive_failures": 56
   },
   "http://uk4-vn.webcast-server.net:9270/,": {
-    "consecutive_failures": 3
-  },
-  "https://54house.fm:9013/stream": {
     "consecutive_failures": 4
   },
+  "https://54house.fm:9013/stream": {
+    "consecutive_failures": 5
+  },
+  "https://aaja.radiocult.fm/stream": {
+    "consecutive_failures": 1
+  },
   "https://azuracast.wearevarious.com/listen/we_are_various/live.mp3": {
-    "consecutive_failures": 29
+    "consecutive_failures": 30
   },
   "https://clydebuiltradio.out.airtime.pro/clydebuiltradio_a": {
-    "consecutive_failures": 20
+    "consecutive_failures": 21
   },
   "https://edge.mixlr.com/channel/vgmet": {
-    "consecutive_failures": 29
+    "consecutive_failures": 30
   },
   "https://headwaxradio.radioca.st/stream": {
-    "consecutive_failures": 6
+    "consecutive_failures": 7
+  },
+  "https://hls-prod.rovr.live/prod/stream_plus02/llhls.m3u8": {
+    "consecutive_failures": 1
   },
   "https://ice.cr1.streamzilla.xlcdn.com:8000/sz=RCOLiveWebradio=mp3-192": {
-    "consecutive_failures": 1
-  },
-  "https://libretime.radioquantica.com/main.mp3": {
-    "consecutive_failures": 1
-  },
-  "https://listen.radioking.com/radio/105610/stream/144949": {
-    "consecutive_failures": 1
-  },
-  "https://muitoradio.out.airtime.pro/muitoradio_a": {
-    "consecutive_failures": 3
-  },
-  "https://screamcheese.radioca.st/stream": {
-    "consecutive_failures": 9
-  },
-  "https://studioneau.out.airtime.pro/studioneau_a": {
     "consecutive_failures": 2
   },
+  "https://listen.radioking.com/radio/105610/stream/144949": {
+    "consecutive_failures": 2
+  },
+  "https://muitoradio.out.airtime.pro/muitoradio_a": {
+    "consecutive_failures": 4
+  },
+  "https://screamcheese.radioca.st/stream": {
+    "consecutive_failures": 10
+  },
+  "https://streamer.radio.co/sd6131729c/listen": {
+    "consecutive_failures": 1
+  },
+  "https://studioneau.out.airtime.pro/studioneau_a": {
+    "consecutive_failures": 3
+  },
   "https://totallywired.out.airtime.pro/totallywired_a": {
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   }
 }
